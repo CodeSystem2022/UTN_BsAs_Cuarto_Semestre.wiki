@@ -10,7 +10,8 @@
      Diseño para Developers
    
 MATERIA: Metodologia de Sistemas 2023  <br> 
-     Java Avanzado / Node <br/>
+     Java Avanzado
+     Node <br/>
 
 <br/>
 
