@@ -20,7 +20,8 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 
 
 * PYTHON<br/>
- `CLASE 1`  <br/>
+
+`CLASE 1`  <br/>
 
 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML<br/>
 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql<br/>
@@ -31,7 +32,7 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 1.7 Prueba final<br/>
 
 * JAVASCRIPT<br/>
- `CLASE 1`  <br/>
+`CLASE 1`  <br/>
 1.1 Comenzamos con el proyecto<br/>
 1.2 Cargamos el código html y js<br/>
 1.3 Avanzamos con css y js<br/>
@@ -40,7 +41,7 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 
 * DISEÑO PARA DEVELOPERS<br/>
 
- `CLASE 1`  <br/>
+`CLASE 1`  <br/>
 1.1 El proceso creativo<br/>
 1.2 Seis conceptos básicos de la composición en diseño<br/>
 1.3 Responsive Desing -> DISEÑO RESPONSIVO<br/>
@@ -52,7 +53,7 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 * JAVA<br/>
 
 
- `CLASE 1`  <br/>
+`CLASE 1`  <br/>
 
 1.1 Método eliminar estudiante y prueba <br/>
 1.2 Creamos el main -> SistemaEstudiantesApp.java <br/>
@@ -68,7 +69,7 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 
 * NODE<br/>
 
- `CLASE 1`  <br/>
+`CLASE 1`  <br/>
 1.1 Ahora veremos las diferentes instalaciones que necesitaremos
 1.2 Comenzamos con Información importante y necesaria
 
