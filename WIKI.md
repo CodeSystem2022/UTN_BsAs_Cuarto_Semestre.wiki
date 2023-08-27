@@ -19,6 +19,7 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 <br/>
 
 
+
 * PYTHON<br/>
 
 `CLASE 1`  <br/>
@@ -31,12 +32,18 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario<br/>
 1.7 Prueba final<br/>
 
-* JAVASCRIPT<br/>
+<br/>
+<br/>
+
+* JAVASCRIPT <br/>
 `CLASE 1`  <br/>
+
 1.1 Comenzamos con el proyecto<br/>
 1.2 Cargamos el código html y js<br/>
 1.3 Avanzamos con css y js<br/>
 1.4 Mostrando detalles finales<br/>
+<br/>
+<br/>
 
 
 * DISEÑO PARA DEVELOPERS<br/>
@@ -48,6 +55,9 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 1.4 DIFERENTES METODOLOGÍAS<br/>
 1.5 TIPS PARA LA ACCESIBILIDAD Y DISEÑO<br/>
 1.6 BRIEF Y REQUERIMIENTOS TÉCNICOS<br/>
+
+<br/>
+<br/>
 
 
 * JAVA<br/>
@@ -66,6 +76,10 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 2.2 Abrimos el archivo en Intellij <br/>
 2.3  Configuración de la base de datos en Spring -> Parte 1 y 2 <br/>
 2.4 Quitamos los errores y ejecutamos <br/>
+
+<br/>
+<br/>
+
 
 * NODE<br/>
 
