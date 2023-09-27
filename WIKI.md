@@ -31,6 +31,18 @@ MATERIA: Metodologia de Sistemas 2023  <br>
 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario<br/>
 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario<br/>
 1.7 Prueba final<br/>
+`CLASE 2`  <br/>
+Profundizando en Python con Sistemas Numéricos -> Parte 1<br/>
+2.1 Comenzamos con -> Decimal, Binario, Octal y Hexadecimal   <br/>
+2.2 Seguimos con -> Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)   <br/>
+2.3 Tipo float como constructor y comienzo de exponencial   <br/>
+2.4 Exponencial negativo y positivo   <br/>
+2.5 Valor Infinito Positivo y negativo   <br/>
+
+`CLASE 3`  <br/>
+`CLASE 4`  <br/>
+`CLASE 5`  <br/>
+
 
 <br/>
 <br/>
