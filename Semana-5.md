@@ -1,1 +1,0 @@
-Realizamos el scrum master de la semana 5.
