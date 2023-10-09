@@ -40,10 +40,33 @@ Profundizando en Python con Sistemas Numéricos -> Parte 1<br/>
 2.5 Valor Infinito Positivo y negativo   <br/>
 
 `CLASE 3`  <br/>
+1.1 Tipo NaN (Not a Number)
+
+1.2 Tipo Bool Parte 1 -> Trabajamos con el constructor bool() <br/>
+Parte 2 -> Utilizamos el tipo str (String) <br/>
+Parte 3 -> Trabajamos con las Colecciones <br/>
+Parte 4 -> Sentencia de control if else <br/>
+Parte 5 -> Terminamos con ciclos <br/>
+ 1.3 Concatenación de String  <br/>
+1.4 Clase help() <br/>
+Parte 1 -> Consulta con la clase str (String) <br/>
+Parte 2 -> Consulta con el módulo math <br/>
 `CLASE 4`  <br/>
+4.1  cuestionario de Diseño para programadores  <br/>
 `CLASE 5`  <br/>
+5.1 Documentación -> doc string <br/>
+5.2 Dunder doc (__doc__) -> parte 1 y 2 <br/>
+5.3 String inmutables <br/>
+5.4 Método join para colecciones a cadenas -> Parte 1 y 2 <br/>
+5.5 Método split cadena a lista -> Parte 1 y 2 <br/>
 
-
+`CLASE 6`  <br/>
+6.1 Parámetro posicional de tipo String <br/>
+6.2 Avanzamos desde una tupla <br/>
+6.3 Uso del método format() -> utilizamos place holder  <br/>
+6.4 Uso del template literal <br/>
+6.5 Uso del método print() para dar formato en la salida <br/>
+6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles <br/>
 <br/>
 <br/>
 
