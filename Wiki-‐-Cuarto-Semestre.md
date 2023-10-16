@@ -112,6 +112,38 @@ Parte 2 -> Consulta con el módulo math <br/>
 2.3  Configuración de la base de datos en Spring -> Parte 1 y 2 <br/>
 2.4 Quitamos los errores y ejecutamos <br/>
 
+
+`CLASE 3`  <br/>
+3.1 Teoría -> Creación del paquete modelo y la clase entidad Estudiante = Parte 1, 2 y  <br/>
+3.2 Creación del paquete repositorio y la Interface -> EstudianteRepositorio = Parte 1, 2 y 3 <br/>
+3.3 Creamos el paquete de servicio y la Interface -> IEstudianteServicio <br/>
+
+
+`CLASE 4`  <br/>
+4.1 Implementación de la Interface IEstudianteServicio <br/>
+Parte 1 -> Método listarEstudiante <br/>
+Parte 2 -> Método buscarEstudiantePorId <br/>
+Parte 3 -> Método guardarEstudiante y eliminarEstudiante <br/>
+Parte 1 -> Implementación de CommandLineRunner <br/>
+Parte 3 -> Configuración básica del main <br/>
+Parte 4 -> Ejecución y limpieza de consola <br/>
+
+`CLASE 5`  <br/>
+
+5.1 Orientación hacía la buena configuración <br/>
+5.2 Aplicación en las teorías<br/>
+5.3 Teoría y menú<br/>
+Ver tablero en Miro<br/>
+5.4 Comenzamos con el Método ejecutarOpciones<br/>
+Parte 1 -> listarEstudiantes<br/>
+Parte 2 -> buscarEstudiantePorId y agregarEstudiante<br/>
+Parte 3 -> modificarEstudiante<br/>
+Parte 4 -> eliminarEstudiante y salir<br/>
+5.5 Ejecutamos y hacemos todas las pruebas<br/>
+
+`CLASE 5`  <br/>
+`CLASE 5`  <br/>
+`CLASE 5`  <br/>
 <br/>
 <br/>
 
