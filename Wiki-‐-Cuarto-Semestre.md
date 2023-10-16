@@ -141,10 +141,38 @@ Parte 3 -> modificarEstudiante<br/>
 Parte 4 -> eliminarEstudiante y salir<br/>
 5.5 Ejecutamos y hacemos todas las pruebas<br/>
 
-`CLASE 5`  <br/>
-`CLASE 5`  <br/>
-`CLASE 5`  <br/>
+`CLASE 6`  <br/>
+6.1 Comenzamos presentando el brief del proyecto<br/>
+6.2 Configuración y descarga del proyecto<br/>
+6.3 Abrimos el proyecto y configuramos<br/>
+Parte 2 -> log-back.xml y commit<br/>
+Parte 3 -> Conexión a la base de datos => Parte 1 y 2<br/>
+
+
+`CLASE 7 `  <br/>
+
+7.1 Clase entidad Libro<br/>
+7.2 Creación de la tabla libro en la base de datos<br/>
+7.3 Capa de Datos -> JpaRepository<br/>
+7.4 Capa de Servicio -> Esto es de buenas prácticas<br/>
+Parte 1 -> Interface ILibroServicio<br/>
+Parte 2 -> Clase LibroServicio => implementación<br/>
+7.5 Capa de Presentación -> Swing<br/>
+7.6 Constructor para la inyección de dependencias de Spring<br/>
+
+`CLASE 8`  <br/>
+8.1 Continuamos con el constructor y el método iniciarForma()<br/>
+8.2 Terminando con el main<br/>
+8.3 Avanzamos con swing y la tabla -> JTable<br/>
 <br/>
+
+`CLASE 9`  <br/>
+9.1 Armando la gráfica con Swing -> JLabel y JTextField<br/>
+9.2 Agregando los botones<br/>
+Parte 1 -> Botón agregar<br/>
+Parte 2 -> Botones para modificar, eliminar y damos forma visual<br/>
+9.3 Acción del botón Agregar -> Agregar libro con Swing<br/> 
+
 <br/>
 
 
